@@ -26,18 +26,14 @@ Modules
     :toctree: api
 
     dla
-    estimator_beta
     tcdq
-    profiler
     transforms
     trotter_error
 
 """
 
 from pennylane2.labs import dla
-from pennylane2.labs import estimator_beta
 from pennylane2.labs import tcdq
-from pennylane2.labs import profiler
 from pennylane2.labs import transforms
 from pennylane2.labs import trotter_error
 

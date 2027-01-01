@@ -314,11 +314,6 @@ layer = "tertiary"
 cannot_depend_on = ["pennylane2.ftqc", "pennylane2.labs"]
 
 [[modules]]
-path = "pennylane2.estimator"
-layer = "tertiary"
-cannot_depend_on = ["pennylane2.ftqc", "pennylane2.labs"]
-
-[[modules]]
 path = "pennylane2.decomposition_rules"
 layer = "tertiary"
 cannot_depend_on = ["pennylane2.ftqc", "pennylane2.labs"]

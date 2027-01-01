@@ -2074,9 +2074,9 @@ Labs
 * The ``tcdq`` module (Train Classical, Deploy Quantum, formerly Phox) supports qudit systems of arbitrary dimension.
   `(#9745) <https://github.com/PennyLaneAI/pennylane/pull/9745>`__
 
-* Labs provides resource templates for arithmetic operators, including :class:`~.labs.estimator_beta.templates.LabsAdder`, :class:`~.labs.estimator_beta.templates.LabsPhaseAdder`,
-  :class:`~.labs.estimator_beta.templates.LabsOutAdder`, ``labs.estimator_beta.templates.ClassicalMultiplier``, :class:`~.labs.estimator_beta.templates.LabsMultiplier`,
-  :class:`~.labs.estimator_beta.templates.LabsModExp`.
+* Labs provides resource templates for arithmetic operators, including ``labs.estimator_beta.templates.LabsAdder``, ``labs.estimator_beta.templates.LabsPhaseAdder``,
+  ``labs.estimator_beta.templates.LabsOutAdder``, ``labs.estimator_beta.templates.ClassicalMultiplier``, ``labs.estimator_beta.templates.LabsMultiplier``,
+  ``labs.estimator_beta.templates.LabsModExp``.
   `(#9390) <https://github.com/PennyLaneAI/pennylane/pull/9390>`__
 
 * TCDQ supports workflows with qudits of non-uniform dimensions.
@@ -2090,10 +2090,10 @@ Labs
   `(#9500) <https://github.com/PennyLaneAI/pennylane/pull/9500>`__
   `(#9516) <https://github.com/PennyLaneAI/pennylane/pull/9516>`__
 
-* The :mod:`pennylane2.labs.profiler <pennylane2.labs.profiler>` module profiles the quantum resources required for
+* The ``labs.profiler`` module profiles the quantum resources required for
   quantum workflows. It contains core functions and classes such as
-  :class:`~pennylane2.labs.profiler.ProfileNode`, :func:`~pennylane2.labs.profiler.profile`, and
-  :func:`~pennylane2.labs.profiler.export_flame_graph_data`.
+  ``labs.profiler.ProfileNode``, ``labs.profiler.profile``, and
+  ``labs.profiler.export_flame_graph_data``.
   `(#9546) <https://github.com/PennyLaneAI/pennylane/pull/9546>`__
 
 * Performance of the Trotter error module is improved by introducing a novel algorithm for
@@ -2107,8 +2107,8 @@ Labs
 * The vibronic Hamiltonian Trotter error workflow supports an additional fragmentation scheme.
   `(#9813) <https://github.com/PennyLaneAI/pennylane/pull/9813>`__
 
-* The class :class:`~pennylane2.labs.estimator_beta.ResourceQfunc` and the function
-  :func:`~pennylane2.labs.estimator_beta.mark_subroutine` allow users to easily define their own
+* The class ``labs.estimator_beta.ResourceQfunc`` and the function
+  ``labs.estimator_beta.mark_subroutine`` allow users to easily define their own
   resource operators from their quantum functions.
   `(#9764) <https://github.com/PennyLaneAI/pennylane/pull/9764>`__
 

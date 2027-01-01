@@ -214,8 +214,6 @@ from pennylane2 import spin
 from pennylane2 import liealg
 from pennylane2.liealg import lie_closure, structure_constants, center
 
-from pennylane2 import estimator
-
 from pennylane2 import testing
 
 from importlib.metadata import version as _metadata_version

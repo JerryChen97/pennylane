@@ -1672,9 +1672,9 @@ Labs: a place for unified and rapid prototyping of research software 🧪
   `in the compilation hub <https://pennylane.ai/compilation/phase-gradient/c-control-rotations>`__.
   `(#9750) <https://github.com/PennyLaneAI/pennylane/pull/9750>`__
 
-* Added resource templates for arithmetic operators which include :class:`~.labs.estimator_beta.templates.LabsAdder`, :class:`~.labs.estimator_beta.templates.LabsPhaseAdder`,
-  :class:`~.labs.estimator_beta.templates.LabsOutAdder`, :class:`~.labs.estimator_beta.templates.ClassicalMultiplier`, :class:`~.labs.estimator_beta.templates.LabsMultiplier`,
-  :class:`~.labs.estimator_beta.templates.LabsModExp`.
+* Added resource templates for arithmetic operators which include ``labs.estimator_beta.templates.LabsAdder``, ``labs.estimator_beta.templates.LabsPhaseAdder``,
+  ``labs.estimator_beta.templates.LabsOutAdder``, ``labs.estimator_beta.templates.ClassicalMultiplier``, ``labs.estimator_beta.templates.LabsMultiplier``,
+  ``labs.estimator_beta.templates.LabsModExp``.
   `(#9390) <https://github.com/PennyLaneAI/pennylane/pull/9390>`__
 
 * Updated the ``make_selectpaulirot_to_phase_gradient_decomp`` decomposition rule factory to have
@@ -1727,10 +1727,10 @@ Labs: a place for unified and rapid prototyping of research software 🧪
         'X': 7.036E+6,
         'Hadamard': 1.055E+7
 
-* Added the :mod:`pennylane2.labs.profiler` which allows users to profile the quantum resources required for
+* Added the ``labs.profiler`` which allows users to profile the quantum resources required for
   their quantum workflows. This contains core functions and classes such as
-  :class:`~.pennylane2.labs.profiler.ProfileNode`, :func:`~.pennylane2.labs.profiler.profile`, and
-  :func:`~.pennylane2.labs.profiler.export_flame_graph_data`.
+  ``labs.profiler.ProfileNode``, ``labs.profiler.profile``, and
+  ``labs.profiler.export_flame_graph_data``.
   `(#9546) <https://github.com/PennyLaneAI/pennylane/pull/9546>`__
 
   .. code-block:: pycon
@@ -1774,8 +1774,8 @@ Labs: a place for unified and rapid prototyping of research software 🧪
 * Added a new fragmentation scheme for the vibronic Hamiltonian Trotter error workflow.
   `(#9813) <https://github.com/PennyLaneAI/pennylane/pull/9813>`__
 
-* Added a class :class:`~.pennylane2.labs.estimator_beta.ResourceQfunc` and a function
-  :func:`~.pennylane2.labs.estimator_beta.mark_subroutine` which allow users to easily define their own
+* Added a class ``labs.estimator_beta.ResourceQfunc`` and a function
+  ``labs.estimator_beta.mark_subroutine`` which allow users to easily define their own
   resource operators from their quantum functions.
   `(#9764) <https://github.com/PennyLaneAI/pennylane/pull/9764>`__
 
@@ -1793,6 +1793,13 @@ Labs: a place for unified and rapid prototyping of research software 🧪
 
 Breaking changes 💔
 ~~~~~~~~~~~~~~~~~~~
+
+* The ``pennylane2.estimator`` module (``qp.estimator``) has been removed, together with the
+  ``labs.estimator_beta`` and ``labs.profiler`` modules that were built on it, and
+  ``qp.exceptions.ResourcesUndefinedError``. Use :func:`~.estimate` to estimate the resources of a
+  ``qjit``-compiled QNode without executing it, or :func:`~.analyze` and :func:`~.track` to
+  inspect them.
+  `(#XXXX) <https://github.com/PennyLaneAI/pennylane/pull/XXXX>`__
 
 * ``qp.math.grad`` and ``qp.math.jacobian`` have been removed. For JAX inputs, use
   :class:`~pennylane2.grad` and :class:`~pennylane2.jacobian`. For PyTorch inputs, use
